@@ -1,0 +1,252 @@
+.wrapper {
+  max-width: 24rem;
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  background-color: var(--secondary);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 100;
+}
+
+.topInfo {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 1rem;
+}
+
+.profilePic {
+  width: 3.5rem;
+  height: 3.5rem;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 0.8rem;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.profilePic > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profileInfo > h1 {
+  font-size: var(--font-normal);
+  font-weight: var(--font-bold);
+  color: var(--text-bold);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.profileInfo > p {
+  font-size: var(--font-small);
+  color: var(--text-clr);
+  font-weight: var(--font-regular);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  margin-top: 3rem;
+  gap: 3rem;
+  width: 100%;
+}
+
+.links ul {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.navItem {
+  width: 100%;
+  background-color: transparent;
+  border-radius: 0.8rem;
+}
+
+.links ul li a {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  padding: 0.8rem 1rem;
+  border-radius: 0.8rem;
+  gap: 0.8rem;
+  color: var(--text-clr);
+  font-size: 1.2rem;
+  font-weight: var(--font-bold);
+  transition:
+    color 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
+    background-color 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  width: 100%;
+}
+
+.links ul li a > svg,
+.linkRow > svg {
+  width: 1.8rem;
+  height: 1.8rem;
+  transition: color 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  flex-shrink: 0;
+}
+
+.linkRow {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 0.8rem;
+}
+
+.links ul li a.letterBtn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.badge {
+  width: 1.6rem;
+  height: 1.6rem;
+  font-size: 1rem;
+  background-color: var(--primary);
+  color: var(--text-bold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.4rem;
+  transition: background-color 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  flex-shrink: 0;
+}
+
+.links ul li a.activeLink,
+.links ul li:hover a {
+  background-color: var(--primary);
+  color: var(--text-bold);
+}
+
+.links ul li a.activeLink svg,
+.links ul li:hover a svg {
+  color: var(--text-bold);
+}
+
+.links ul li a.activeLink .badge,
+.links ul li:hover a.letterBtn .badge {
+  background-color: var(--icon-hover);
+}
+
+.socials li a span svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  transform: rotate(-45deg);
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.socials li:hover a span svg {
+  transform: rotate(0deg);
+}
+
+.socialTitle {
+  font-size: 1rem;
+  font-weight: var(--font-regular);
+  color: var(--text-clr);
+  padding: 0 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2rem;
+}
+
+.pinned {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--primary);
+  border-radius: 0.8rem;
+  padding: 1rem;
+  cursor: pointer;
+}
+
+.pinned h3 {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 0.8rem;
+  font-size: 1rem;
+  font-weight: var(--font-regular);
+  color: var(--text-clr);
+  text-transform: uppercase;
+  letter-spacing: 0.2rem;
+}
+
+.pinned h3 > svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  flex-shrink: 0;
+}
+
+.image {
+  width: 100%;
+  margin-top: 1rem;
+  border-radius: 0.4rem;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+}
+
+.image > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.pinned:hover img {
+  transform: scale(1.05);
+}
+
+.desc {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1rem;
+  gap: 1.5rem;
+}
+
+.desc > h1 {
+  font-size: 1.2rem;
+  font-weight: var(--font-bold);
+  color: var(--text-bold);
+}
+
+.arrowIcon {
+  width: 1.6rem;
+  height: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-bold);
+  border-radius: 0.4rem;
+  background-color: var(--icon-hover);
+  flex-shrink: 0;
+}
+
+.arrowIcon svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  transform: rotate(-45deg);
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.pinned:hover .desc span svg {
+  transform: rotate(0);
+}

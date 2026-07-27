@@ -1,0 +1,101 @@
+.wrapper {
+  width: 100%;
+  padding: 8rem 8rem 4rem 8rem;
+}
+
+.about {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 3rem;
+  width: 100%;
+}
+
+.info,
+.image {
+  flex: 1 1 0%;
+  width: 50%;
+}
+
+.mark {
+  font-size: 1.2rem;
+  font-weight: var(--font-bold);
+  color: var(--text-bold);
+  padding: 0.5rem 1rem;
+  background-color: var(--secondary);
+  border-radius: 5rem;
+  display: inline-block;
+}
+
+.title {
+  font-size: 6.4rem;
+  font-weight: var(--font-bold);
+  color: var(--text-bold);
+  letter-spacing: -0.06rem;
+  line-height: 110%;
+  margin-top: 2rem;
+}
+
+.info > p {
+  font-size: 1.8rem;
+  font-weight: var(--font-regular);
+  color: var(--text-bold);
+  margin-top: 2rem;
+}
+
+.signature {
+  margin-top: 2rem;
+}
+
+.image {
+  overflow: hidden;
+  padding: 0.6rem;
+  border-radius: 1.6rem;
+  background-color: var(--icon-hover);
+}
+
+.image > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.facts {
+  width: 100%;
+  margin-top: 8rem;
+}
+
+.subtitle {
+  font-size: 4rem;
+  font-weight: var(--font-bold);
+  color: var(--text-bold);
+}
+
+.cover {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 4rem;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.list > h2 {
+  font-size: 1.6rem;
+  font-weight: var(--font-regular);
+  color: var(--text-bold);
+}
+
+.line {
+  height: 0;
+  border: 1px solid var(--text-bold);
+  opacity: .1;
+  border-radius: 5rem;
+}
